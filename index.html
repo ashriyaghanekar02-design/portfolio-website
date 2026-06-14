@@ -2,52 +2,77 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Personal Portfolio Website">
-    <meta name="keywords" content="Portfolio, Student, Web Developer">
+    <meta name="keywords" content="Portfolio, Web Developer, Projects">
     <meta name="author" content="Your Name">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Home | Portfolio</title>
+    <title>My Portfolio</title>
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-<header>
-    <h1>My Portfolio</h1>
+<header role="banner">
 
     <nav aria-label="Main Navigation">
+
+        <h1>My Portfolio</h1>
+
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
-    </nav>
-</header>
 
+        <button id="theme-btn">🌙</button>
+
+    </nav>
+
+</header>
 <main>
 
-<section>
-    <h2>Welcome</h2>
-    <p>Hello! I am a student and aspiring web developer.</p>
+    <section class="hero">
+
+    <div>
+        <h2>Hello, I'm Ashriya</h2>
+
+        <p>
+            Web Developer and Technology Enthusiast.
+        </p>
+
+        <a href="projects.html" class="btn">
+            View Projects
+        </a>
+    </div>
+<div>
+        <img
+        src="images/myphoto.jpg" 
+        alt="Ashriya Profile Photo">
+
+</div>
+
 </section>
 
-<section>
+<section class="skills">
+
     <h2>Skills</h2>
-    <ul>
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-    </ul>
+
+    <div class="skill-card">HTML5</div>
+    <div class="skill-card">CSS3</div>
+    <div class="skill-card">JavaScript</div>
+
 </section>
 
 </main>
 
 <footer>
-    <p>&copy; 2026 My Portfolio</p>
+    <p>&copy; 2026 Ashriya Ghanekar </p>
 </footer>
+
+<script src="js/script.js"></script>
 
 </body>
 </html>
